@@ -10,14 +10,15 @@ By downloading, installing, or playing our Games, you agree to the terms outline
 
 ---
 
-# 1. Information We Do NOT Collect
+# 1.1 Information We Do NOT Collect
 We do not collect, request, or store any personal information that can identify you directly, such as:
 - Your real name, home address, or telephone number
 - Your email address (unless you voluntarily contact our support team)
 - Your contacts, calendar, camera, or microphone
-- Precise GPS location data
 - Financial or payment credentials
 
+# 1.2 Information We Do Collect
+- Precise GPS location data
 ---
 
 # 2. Information Stored Locally on Your Device
